@@ -1,0 +1,4 @@
+.PVS-Studio/
+build/
+cmake-build-*/
+.idea/
